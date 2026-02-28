@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welding & Fabrication | Maushy Construction</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&family=Syne:wght@400;700;800&display=swap"
+        rel="stylesheet">
+    <style>
+        .service-hero {
+            padding: 160px 0 80px;
+            background: var(--bg-darker);
+            text-align: center;
+        }
+
+        .service-content {
+            padding: 80px 0;
+        }
+
+        .service-details {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .service-details h2 {
+            margin-bottom: 30px;
+            color: var(--primary);
+        }
+
+        .service-details p {
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+            color: var(--text-grey);
+        }
+
+        .service-details ul {
+            margin: 30px 0;
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 15px;
+        }
+
+        @media(min-width: 768px) {
+            .service-details ul {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        .service-details li {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .service-details li::before {
+            content: '▲';
+            color: var(--primary);
+            font-size: 0.8rem;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-top: 50px;
+            color: var(--primary);
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+    <header id="navbar" class="scrolled">
+        <div class="container nav-container">
+            <a href="../index.html" class="logo">
+                <span class="logo-icon">▲</span>
+                <span class="logo-text">MAUSHY</span>
+            </a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="../index.html#hero">Home</a></li>
+                    <li><a href="../index.html#services">Services</a></li>
+                    <li><a href="../index.html#projects">Projects</a></li>
+                    <li><a href="../index.html#contact">Contact</a></li>
+                    <li><a href="../index.html#quoteWizard" class="nav-cta">Get Quote</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="service-hero">
+        <div class="container">
+            <h4 class="module-pre">Specialized Expertise</h4>
+            <h1 class="hero-main-title">Welding & Fabrication</h1>
+        </div>
+    </section>
+
+    <section class="service-content">
+        <div class="container">
+            <div class="service-details">
+                <h2>Forging the Future</h2>
+                <p>Industrial-grade welding and custom metal fabrication. From structural steel to artistic metalwork,
+                    we shape metal into monuments. Our fabrication facility is equipped with state-of-the-art tools for
+                    precision cutting, bending, and joining.</p>
+                <p>We provide structural steel for multi-story buildings, custom portal frames for warehouses, and
+                    decorative wrought iron for luxury estates.</p>
+                <ul>
+                    <li>Structural Steel Frameworks</li>
+                    <li>Warehousing Solutions</li>
+                    <li>Custom Gate Fabrication</li>
+                    <li>Industrial Mezzanines</li>
+                    <li>Pipe Welding & Fitting</li>
+                    <li>Artistic Metal Installations</li>
+                </ul>
+                <a href="../index.html#services" class="back-link">← Back to all services</a>
+                <div style="margin-top: 40px;">
+                    <a href="../index.html#quoteWizard" class="btn-architect">Get Welding Quote <span
+                            class="btn-plus">+</span></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="architectural-footer">
+        <div class="container">
+            <div class="footer-meta">
+                <p>© 2026 Maushy Construction Industrial. Registered NCA-1 Firm.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

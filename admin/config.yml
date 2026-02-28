@@ -1,0 +1,25 @@
+backend:
+  name: git-gateway
+  branch: main # Branch to update (optional; defaults to master)
+
+media_folder: "assets/uploads"
+public_folder: "/assets/uploads"
+
+collections:
+  - name: "feed"
+    label: "Project Updates"
+    files:
+      - name: "updates"
+        label: "Live Feed Updates"
+        file: "content/feed.json"
+        fields:
+          - { label: "Updates", name: "items", widget: "list", fields: [
+              { label: "Date", name: "date", widget: "datetime" },
+              { label: "Status", name: "status", widget: "select", options: ["ACTIVE", "COMPLETE", "ON HOLD"], default: "ACTIVE" },
+              { label: "Type", name: "type", widget: "select", options: ["note", "photo", "video"], default: "note" },
+              { label: "Title", name: "title", widget: "string" },
+              { label: "Description", name: "description", widget: "text" },
+              { label: "Media", name: "media", widget: "image", required: false },
+              { label: "Video URL", name: "video_url", widget: "string", required: false, hint: "YouTube or Social Media URL" }
+            ]
+          }
